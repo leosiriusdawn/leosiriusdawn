@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Working on:
+- New paradigm CAD
+- Community owned energy infrastructure
+- Software that writes Software (software metadevelopment)
+
+Leo (Sirius) Dawn
+Pronouns: They/Them (nonbinary)
